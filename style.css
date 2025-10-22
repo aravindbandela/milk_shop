@@ -1,0 +1,125 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+header { background:#98408f; padding:10px; text-align:center; }
+nav a { margin: 0 10px; text-decoration:none; color:#899331; }
+nav a.active { font-weight:bold; }
+.products { display:flex; flex-wrap:wrap; justify-content:center; }
+.product { border:1px solid #3eacc8; padding:10px; margin:10px; text-align:center; width:200px; }
+.product img { width:100px; }
+.cart-container { padding:10px; }
+.cart-item { margin:5px 0; }
+.order-btn { display:inline-block; padding:10px 20px; background:#190a8e; color:#fff; text-decoration:none; border-radius:5px; margin-top:10px; }
+.order-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #1b6776; /* Orange-red color for home button */
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: #14b554;
+}
+.clear-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #589e16; /* Red for clear button */
+    color: #400a7a;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.clear-btn:hover {
+    background-color: #ca547a;
+}
+
+.cart-buttons {
+    margin-top: 15px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background-color: #b262a5;
+}
+
+header {
+    background:#a6b89f;
+    padding:15px;
+    text-align:center;
+    border-bottom: 2px solid #ccc;
+}
+
+.logo {
+    width: 200px;
+    border: 2px solid hsla(240, 4%, 78%, 0.947); /* WhatsApp green border around logo */
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+nav a.active {
+    color:#25D366;
+}
+
+.home-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px;
+    border: 2px solid #25D366; /* Green border */
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.home-container h2 {
+    color: #41629c;
+    margin-bottom: 15px;
+}
+
+.home-container p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.order-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: hsla(300, 2%, 49%, 0.941); /* Orange-red */
+    color: #000000;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: #167385;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #b14f85;
+    border-top: 2px solid #bbb8bc2f;
+    margin-top: 50px;
+}
